@@ -12,6 +12,6 @@
 
 <p>
   <picture>
-    <img src="https://skillicons.dev/icons?i=godot,lua,c,cpp"/>
+    <img src="https://skillicons.dev/icons?i=godot,lua,c,cpp,java"/>
   </picture>
 </p>
